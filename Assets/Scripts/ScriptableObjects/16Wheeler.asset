@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b1d01c2268e4fbeb43e64008d2f810c, type: 3}
+  m_Name: 16Wheeler
+  m_EditorClassIdentifier: 
+  springStrength: 30000
+  hoverHeight: 0.81
+  dampingFactor: 2000
+  raycastExtraLength: 0.25
+  topSpeed: 27.4
+  radialAcceleration: 105
+  maxRadialSpeed: 297
+  maxSteeringAngle: 35
+  corneringStiffness: 2029
+  trackDrag: 250
+  trackLateralFriction: 1
+  numberOfAxles: 8
+  drivetrain: 0
+  drivenWheels: 0
+  axleConfigs:
+  - steeringAxle: 1
+    driveAxle: 1
+  - steeringAxle: 0
+    driveAxle: 1
+  - steeringAxle: 0
+    driveAxle: 0
+  - steeringAxle: 0
+    driveAxle: 0
+  - steeringAxle: 0
+    driveAxle: 0
+  - steeringAxle: 0
+    driveAxle: 0
+  - steeringAxle: 0
+    driveAxle: 0
+  - steeringAxle: 0
+    driveAxle: 0
+  accelerationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  baseDriveForce: 9794
+  mass: 7500
+  centerOfGravity: {x: 0, y: -0.3, z: 0}
+  chassisHeight: 2
+  wheelbaseWidth: 2
+  DebugToFile: 0
